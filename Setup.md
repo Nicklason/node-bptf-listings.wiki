@@ -7,3 +7,5 @@ The access token is needed in order to get, create, and remove your listings. Yo
 
 # Setup
 Once you've retrieved your access token and api key, you can look [here](https://github.com/Nicklason/node-bptf-listings/blob/master/examples/setup.js) for an example on setting up the module.
+
+For configuration of the module, click [here](https://github.com/Nicklason/node-bptf-listings/wiki/configuration).
