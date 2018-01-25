@@ -1,7 +1,7 @@
 # Pre-setup
 In order to use the module, you need find your backpack.tf access token. To get it, go to [https://backpack.tf/connections](https://backpack.tf/connections) and copy your token, or create a new one if you havn't.
 
-You will also need to get your api key from Steam, you can get it[here](http://steamcommunity.com/dev/apikey).
+You will also need to get your api key from Steam, you can get it [here](http://steamcommunity.com/dev/apikey).
 
 The access token is needed in order to get, create, and remove your listings. Your steam api key is used to get the schema.
 
