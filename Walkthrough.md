@@ -1,0 +1,3 @@
+This module uses the [TF2 item schema](https://api.steampowered.com/IEconItems_440/GetSchema/v0001/?language=English) in order to ease the creation of listings. I've made a module for that aswell, you can see it [here](https://github.com/Nicklason/node-tf2-items).
+
+You have a few things you need to do before you can start using the module, continue to [setup](https://github.com/Nicklason/node-bptf-listings/wiki/setup).
