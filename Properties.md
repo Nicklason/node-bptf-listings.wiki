@@ -7,7 +7,7 @@ An `array` of listings, it is the raw response from [/api/classifieds/listings](
 # cap
 Your listing cap, it is the max amount of listings that you can have at any given moment. You can get more by [donating](https://backpack.tf/donate) or get it doubled with [premium](https://backpack.tf/premium/subscribe).
 
-# promotesRemaining
+# promotes
 The amount of promoted listings that you have remaining, this module does not (currently) support that because you can't use their APIs to do that.
 
 # actions
