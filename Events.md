@@ -8,6 +8,7 @@ Emitted when a listing has successfully been created.
 Emitted when a listing has successfully been removed.
 
 ## error
+* type - `create` or `remove`. The action that was attempted to do.
 * identifier - The name / id of the item / listing that you have tried to create / remove.
 * reason - An id or message with the reason for the error.
 
