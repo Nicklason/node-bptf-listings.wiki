@@ -6,7 +6,7 @@
   * waitTime - Time to wait before creating and removing listings in milliseconds (default = 1000).
 
 Constructs a new instance of `bptf-listings`.
-## init([callback])
+## init(callback)
 * callback - Required, use it to determine if you can use the module to its fullest.
   * err - If an error occurred, this is an `Error` object, otherwise `null`. Will return an error if it did not finish successfully.
 
