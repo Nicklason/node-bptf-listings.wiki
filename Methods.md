@@ -31,4 +31,4 @@ Create listings and force existing ones to update if wanted.
 * ids - An `array` of listing ids to remove.
 
 ## removeListing(id)
-* id - An single listing id to remove.
+* id - A single listing id to remove.
