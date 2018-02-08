@@ -7,6 +7,11 @@ Emitted when a listing has successfully been created.
 
 Emitted when a listing has successfully been removed.
 
+## heartbeat
+* bumped - The amount of listings that has been bumped.
+
+Event for when a heartbeat has been successfully sent.
+
 ## error
 * type - `create` or `remove`. The action that was attempted to do.
 * identifier - The name / id of the item / listing that you have tried to create / remove.
