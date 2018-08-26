@@ -18,5 +18,3 @@ A listing consists of the following:
   * metal - Optional `decimal`. How much refined you want to buy / sell the item for (`0`, `0.05`, `0.11`, `0.16` and so on).
 
 Only applies to the `createListing` and `createListings` methods.
-
-Does not work with unusual effects and decorated items / warpaints. You can make sell listings though.
