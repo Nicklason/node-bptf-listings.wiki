@@ -13,7 +13,7 @@ A listing consists of the following:
 * promote - Optional. Set to `1` to promote this listing. You must have promote listings (and therefore be Premium), otherwise it is ignored. Only supported by sell listings.
 * buyout - Set to `0` to allow negotiation.
 * details - Listing comment. Limited to 200 characters.
-* currencies - Required, an object with `metal` and `keys`.
+* currencies - Required, an object with `keys` and `metal`.
   * keys - Optional `integer`. How many keys you want to buy / sell the item for.
   * metal - Optional `decimal`. How much refined you want to buy / sell the item for (`0`, `0.05`, `0.11`, `0.16` and so on).
 
