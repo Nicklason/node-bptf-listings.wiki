@@ -20,7 +20,7 @@ Event for when a heartbeat has been successfully sent.
 Emitted when an error occurred while trying to create / remove a listing.
 
 ## retry
-* name - The name of the item in the listing.
+* name - The name, or id, of the item in the listing.
 * retryTime - The `epoch` time for when the listing can be edited (30 minutes after the listing has last been created / edited)
 
 Emitted when an error occurred, and it had to do with a listing trying to be made, but needed to wait because it has recently been created / edited.
