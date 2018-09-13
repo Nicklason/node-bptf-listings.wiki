@@ -1,9 +1,8 @@
 ## Constructor(options)
 * options - Optional, but recommended to use.
-  * token - Your backpack.tf access token.
-  * key - Your steam api key.
-  * retryTime - Time to wait before trying to do a request again in milliseconds (default = 2000).
-  * waitTime - Time to wait before creating and removing listings in milliseconds (default = 1000).
+  * accessToken - Your backpack.tf access token.
+  * apiKey - Your steam api key.
+  * waitTime - Time to wait before creating and removing listings (milliseconds, default = 1000).
 
 Constructs a new instance of `bptf-listings`.
 ## init(callback)
