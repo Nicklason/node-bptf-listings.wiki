@@ -17,13 +17,13 @@ It is required to call this (and finish successfully) to be able to use the crea
 
 Get your listings from backpack.tf
 ## createListings(listings [, forceUpdate])
-* listings - Required, an `array` of [listings](https://github.com/Nicklason/node-bptf-listings/wiki/Listings).
+* listings - Required, an `array` of [listings](https://github.com/Nicklason/node-bptf-listings/wiki/Listing).
 * forceUpdate - Optional `boolean`. The module will look for a listing that matches the intent and item / id and remove it if it found one. Will not remove the listing if the found one is more than 30 minutes old (then we can just relist it).
 
 Create listings and force existing ones to update if wanted.
 
 ## createListing(listing [, forceUpdate])
-* listing - Required, a [listing](https://github.com/Nicklason/node-bptf-listings/wiki/Listings).
+* listing - Required, a [listing](https://github.com/Nicklason/node-bptf-listings/wiki/Listing).
 * forceUpdate - Optional `boolean`. The module will look for a listing that matches the intent and item / id and remove it if it found one. Will not remove the listing if the found one is more than 30 minutes old (then we can just relist it).
 
 ## removeListings(ids)
